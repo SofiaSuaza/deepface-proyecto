@@ -1,5 +1,6 @@
 flask
-deepface
 opencv-python-headless
-tf-keras
-retina-face
+tensorflow==2.16.1
+tf-keras==2.16.0
+deepface
+gunicorn
