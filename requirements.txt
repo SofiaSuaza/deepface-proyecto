@@ -1,6 +1,5 @@
 flask
 opencv-python-headless
-tensorflow==2.16.1
-tf-keras==2.16.0
+tf-keras
 deepface
 gunicorn
